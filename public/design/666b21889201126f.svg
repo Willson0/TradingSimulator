@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24.0392" height="24.0389" viewBox="0 0 24.0392 24.0389" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="cursor">
+<path id="Vector 10" d="M15.0356 12.6146V11.4243L24.0196 12.0148L15.0356 12.6146Z" fill="white" stroke-width="0.587944" stroke="white"/>
+<path id="Vector 11" d="M12.6125 9.03627L11.4265 9.03627L12.0148 0.0194426L12.6125 9.03627Z" fill="white" stroke-width="0.587944" stroke="white"/>
+<path id="Vector 13" d="M11.4266 15.0026L12.6125 15.0026L12.0242 24.0194L11.4266 15.0026Z" fill="white" stroke-width="0.587944" stroke="white"/>
+<path id="Vector 12" d="M9.00353 11.4243L9.00353 12.6146L0.0195846 12.0241L9.00353 11.4243Z" fill="white" stroke-width="0.587944" stroke="white"/>
+<g id="Ellipse 40">
+<ellipse cx="12.0194" cy="12.0194" rx="1.46228" ry="1.46764" fill="white"/>
+<mask id="stroke0_0_3716" fill="white">
+<path d="M13.4817 12.0194C13.4817 12.83 12.827 13.487 12.0194 13.487C11.2118 13.487 10.5571 12.83 10.5571 12.0194C10.5571 11.2089 11.2118 10.5518 12.0194 10.5518C12.827 10.5518 13.4817 11.2089 13.4817 12.0194Z"/>
+</mask>
+<ellipse cx="12.0194" cy="12.0194" rx="1.46228" ry="1.46764" stroke-width="1.17589" stroke="white" mask="url(#stroke0_0_3716)"/>
+</g>
+</g>
+</svg>

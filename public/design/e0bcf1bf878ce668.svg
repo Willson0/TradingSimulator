@@ -1,0 +1,22 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#209;&#130;&#209;&#145;&#208;&#188;&#208;&#189;&#208;&#176;&#209;&#143;">
+<foreignObject x="-45.6" y="-45.6" width="126.2" height="126.2"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(22.8px);clip-path:url(#bgblur_0_0_1516_clip_path);height:100%;width:100%"></div></foreignObject><circle id="Ellipse 54" data-figma-bg-blur-radius="45.6" cx="17.5" cy="17.5" r="17.5" fill="white" fill-opacity="0.04"/>
+<g id="Group 9">
+<mask id="stroke0_0_1516" fill="white">
+<path d="M22.8111 17.4999C22.8111 20.4333 20.4332 22.8112 17.4998 22.8112C14.5664 22.8112 12.1885 20.4333 12.1885 17.4999C12.1885 14.5666 14.5664 12.1886 17.4998 12.1886C20.4332 12.1886 22.8111 14.5666 22.8111 17.4999Z"/>
+</mask>
+<ellipse id="Ellipse 57" cx="17.4998" cy="17.4999" rx="5.31132" ry="5.31132" stroke-width="2" stroke="white" mask="url(#stroke0_0_1516)"/>
+<path id="Vector 53" d="M17.5002 10.7051V5.5" stroke-linecap="round" stroke="white"/>
+<path id="Vector 57" d="M12.5121 12.677L8.69141 9.14219" stroke-linecap="round" stroke="white"/>
+<path id="Vector 59" d="M22.4874 12.677L26.3081 9.14219" stroke-linecap="round" stroke="white"/>
+<path id="Vector 55" d="M10.7051 17.2914L5.5 17.2914" stroke-linecap="round" stroke="white"/>
+<path id="Vector 54" d="M17.5 29.5001V24.295" stroke-linecap="round" stroke="white"/>
+<path id="Vector 58" d="M26.3085 25.4406L22.4878 21.9058" stroke-linecap="round" stroke="white"/>
+<path id="Vector 60" d="M8.69154 25.4406L12.5122 21.9058" stroke-linecap="round" stroke="white"/>
+<path id="Vector 56" d="M29.5 17.2914L24.2949 17.2914" stroke-linecap="round" stroke="white"/>
+</g>
+</g>
+<defs>
+<clipPath id="bgblur_0_0_1516_clip_path" transform="translate(45.6 45.6)"><circle cx="17.5" cy="17.5" r="17.5"/>
+</clipPath></defs>
+</svg>

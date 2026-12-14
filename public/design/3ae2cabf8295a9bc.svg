@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24.5" height="24" viewBox="0 0 24.5 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#209;&#133;&#208;&#183;&#209;&#135;&#208;&#190;&#208;&#184;&#209;&#130;&#208;&#176;_&#208;&#184;&#208;&#189;&#209;&#129;&#209;&#130;&#209;&#128;&#209;&#131;&#208;&#188;&#208;&#181;&#208;&#189;&#209;&#130;">
+<mask id="stroke0_0_148" fill="white">
+<path d="M5.75992 2.96061C5.75992 4.59572 4.47052 5.92123 2.87996 5.92123C1.2894 5.92123 0 4.59572 0 2.96061C0 1.32551 1.2894 0 2.87996 0C4.47052 0 5.75992 1.32551 5.75992 2.96061Z"/>
+</mask>
+<ellipse id="Ellipse 52" cx="2.87996" cy="2.96061" rx="2.87996" ry="2.96061" stroke-width="2" stroke="#EBEBEB" mask="url(#stroke0_0_148)"/>
+<mask id="stroke1_0_148" fill="white">
+<path d="M5.75992 21.0394C5.75992 22.6745 4.47052 24 2.87996 24C1.2894 24 0 22.6745 0 21.0394C0 19.4043 1.2894 18.0788 2.87996 18.0788C4.47052 18.0788 5.75992 19.4043 5.75992 21.0394Z"/>
+</mask>
+<ellipse id="Ellipse 53" cx="2.87996" cy="21.0394" rx="2.87996" ry="2.96061" stroke-width="2" stroke="#EBEBEB" mask="url(#stroke1_0_148)"/>
+<path id="Vector 37" d="M5.70742 20.9341H24" stroke-linecap="round" stroke="#EBEBEB"/>
+<path id="Vector 39" d="M3.52495 15.3115L23.9994 15.3115" stroke-linecap="round" stroke="#EBEBEB"/>
+<path id="Vector 38" d="M5.70742 2.96045H24" stroke-linecap="round" stroke="#EBEBEB"/>
+<path id="Vector 40" d="M11.6455 5.14453V12.1272C11.6455 12.6795 12.0932 13.1272 12.6455 13.1272H14.8539" stroke-linecap="round" stroke="#EBEBEB"/>
+</g>
+</svg>
